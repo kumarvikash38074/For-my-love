@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A birthday surprise for Laly that unlocks at midnight in Cambodia."
+    />
+    <title>For Laly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Parisienne&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="surprise.css" />
+  </head>
+  <body class="is-locked">
+    <div class="site-shell">
+      <div class="sky-orbs" aria-hidden="true">
+        <span class="sky-orb sky-orb-a"></span>
+        <span class="sky-orb sky-orb-b"></span>
+        <span class="sky-orb sky-orb-c"></span>
+      </div>
+
+      <section class="lock-screen" id="lockScreen" aria-labelledby="lockTitle">
+        <div class="lock-backdrop" aria-hidden="true">
+          <img
+            src="IMG_20260502_161759_869.jpg"
+            alt=""
+            style="--pos-x: 56%; --pos-y: 34%;"
+          />
+        </div>
+
+        <div class="floating-hearts" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="sparkle-field" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="lock-panel">
+          <p class="eyebrow">For My Birthday Girl</p>
+          <p class="script-line">A little world made to wake up with your midnight</p>
+          <h1 id="lockTitle">
+            This surprise stays sealed until May 5, 2026 at 12:00 AM in Cambodia.
+          </h1>
+          <p class="lock-copy">
+            I wanted the first second of your birthday to belong to love, so this page
+            will stay closed until your clock turns midnight.
+          </p>
+
+          <div class="countdown-grid" aria-label="Countdown until the surprise unlocks">
+            <article class="countdown-unit" id="daysUnit">
+              <span class="unit-glow"></span>
+              <strong id="daysValue">00</strong>
+              <small>Days</small>
+            </article>
+            <article class="countdown-unit" id="hoursUnit">
+              <span class="unit-glow"></span>
+              <strong id="hoursValue">00</strong>
+              <small>Hours</small>
+            </article>
+            <article class="countdown-unit" id="minutesUnit">
+              <span class="unit-glow"></span>
+              <strong id="minutesValue">00</strong>
+              <small>Minutes</small>
+            </article>
+            <article class="countdown-unit" id="secondsUnit">
+              <span class="unit-glow"></span>
+              <strong id="secondsValue">00</strong>
+              <small>Seconds</small>
+            </article>
+          </div>
+
+          <div class="time-card-grid">
+            <article class="time-card">
+              <span class="time-label">Cambodia Now</span>
+              <strong id="cambodiaTime">--:--:--</strong>
+              <p id="cambodiaDate">--</p>
+            </article>
+            <article class="time-card">
+              <span class="time-label">India Now</span>
+              <strong id="indiaTime">--:--:--</strong>
+              <p id="indiaDate">--</p>
+            </article>
+          </div>
+
+          <p class="unlock-moment">
+            Unlock moment:
+            <strong>May 5, 2026 12:00 AM Cambodia</strong>
+            and
+            <strong>May 4, 2026 10:30 PM India</strong>
+          </p>
+
+          <p class="unlock-status" id="unlockStatus" aria-live="polite">
+            The countdown is holding your surprise for just a little longer.
+          </p>
+        </div>
+      </section>
+
+      <main id="gift" class="gift-app" hidden aria-hidden="true">
+        <header class="gift-header">
+          <div>
+            <p class="eyebrow">For Laly</p>
+            <p class="header-copy">Unlocked by her midnight, carried by my heart</p>
+          </div>
+          <p class="header-hint">Swipe the story or use the orbit below</p>
+        </header>
+
+        <div class="slider-window">
+          <div class="slider-track" id="sliderTrack">
+            <section class="slide is-active" aria-label="Opening page">
+              <article class="slide-card hero-layout">
+                <div class="hero-copy reveal-a">
+                  <p class="eyebrow">First Wish</p>
+                  <p class="script-line soft">Happy birthday, my love</p>
+                  <h2>Some people enter a life quietly and still change everything.</h2>
+                  <p>
+                    That is what you did to mine. You became the soft thought I return
+                    to, the face that calms me, and the person my heart keeps choosing.
+                  </p>
+                  <p>
+                    Since I cannot stand in front of you tonight, I made this little
+                    place so my love could still arrive first and wrap around you.
+                  </p>
+                  <div class="love-chip-row">
+                    <span class="love-chip">From India to Cambodia</span>
+                    <span class="love-chip">Made only for Laly</span>
+                  </div>
+                </div>
+
+                <div class="hero-stage reveal-b">
+                  <figure class="photo-card hero-main">
+                    <img
+                      src="IMG_20260502_161759_869.jpg"
+                      alt="Laly smiling softly in a candid photo"
+                      style="--pos-x: 56%; --pos-y: 34%;"
+                    />
+                  </figure>
+
+                  <figure class="photo-card hero-polaroid hero-left float-card">
+                    <img
+                      src="IMG_20260425_130844_048.jpg"
+                      alt="Close-up portrait of Laly with glasses"
+                      style="--pos-x: 50%; --pos-y: 22%;"
+                    />
+                  </figure>
+
+                  <figure class="photo-card hero-polaroid hero-right float-card">
+                    <img
+                      src="IMG_20260428_121543_225.jpg"
+                      alt="Portrait of Laly with heart filter and glasses"
+                      style="--pos-x: 50%; --pos-y: 24%;"
+                    />
+                  </figure>
+
+                  <div class="hero-note reveal-c">Every heartbeat on this page says your name.</div>
+                </div>
+              </article>
+            </section>
+
+            <section class="slide" aria-label="Distance page">
+              <article class="slide-card distance-layout">
+                <div class="distance-copy reveal-a">
+                  <p class="eyebrow">Midnight Promise</p>
+                  <p class="script-line soft">Two countries, one midnight</p>
+                  <h2>I waited for your clock, not mine.</h2>
+                  <p>
+                    Because love is not only in big speeches. Sometimes it lives in
+                    careful little choices, like choosing your midnight over my comfort
+                    and letting your birthday begin exactly on your side of the sky.
+                  </p>
+                  <p>
+                    Distance can keep our hands apart for now, but it cannot stop me
+                    from showing up for you with intention.
+                  </p>
+
+                  <div class="clock-cluster">
+                    <article class="clock-card">
+                      <span>Cambodia</span>
+                      <strong id="cambodiaClock">--:--:--</strong>
+                      <p>Your birthday arrives here first.</p>
+                    </article>
+
+                    <article class="clock-card">
+                      <span>India</span>
+                      <strong id="indiaClock">--:--:--</strong>
+                      <p>I stay behind by ninety minutes and still run to you.</p>
+                    </article>
+                  </div>
+
+                  <div class="route-card">
+                    <span>Phnom Penh</span>
+                    <span class="route-line"></span>
+                    <span>India</span>
+                  </div>
+                </div>
+
+                <div class="film-stage reveal-b">
+                  <figure class="photo-card film-frame film-frame-tall">
+                    <img
+                      src="IMG_20260428_101034_837.jpg"
+                      alt="Soft glowing portrait of Laly"
+                      style="--pos-x: 46%; --pos-y: 22%;"
+                    />
+                  </figure>
+
+                  <div class="film-stack">
+                    <figure class="photo-card film-frame film-frame-wide">
+                      <img
+                        src="IMG_20260428_121711_457.jpg"
+                        alt="Warm close-up portrait of Laly"
+                        style="--pos-x: 52%; --pos-y: 26%;"
+                      />
+                    </figure>
+
+                    <figure class="photo-card film-frame film-frame-square">
+                      <img
+                        src="IMG_20260425_132039_835.jpg"
+                        alt="Playful close-up portrait of Laly"
+                        style="--pos-x: 50%; --pos-y: 24%;"
+                      />
+                    </figure>
+                  </div>
+
+                  <p class="film-caption reveal-c">
+                    Distance can count miles. It still cannot count what I feel for you.
+                  </p>
+                </div>
+              </article>
+            </section>
+
+            <section class="slide" aria-label="Love letter page">
+              <article class="slide-card letter-layout">
+                <div class="letter-paper reveal-a">
+                  <p class="eyebrow">Love Letter</p>
+                  <p class="script-line ink">A letter for the girl I miss</p>
+                  <h2>If I could be there tonight, I would spend every second making you feel adored.</h2>
+                  <p>
+                    I would look at you longer than usual, smile at you for no reason,
+                    and make sure your birthday felt as warm as the way you make my
+                    heart feel.
+                  </p>
+                  <p>
+                    You have this beautiful way of being gentle without being weak,
+                    quiet without ever being forgettable, and lovely without even
+                    trying. The more I know you, the deeper I fall.
+                  </p>
+                  <p>
+                    So until I can hold your hand for real, keep this as proof that
+                    somewhere in India there is a heart thinking of you with a softness
+                    that only grows.
+                  </p>
+                  <p class="letter-signature">With all my love.</p>
+                </div>
+
+                <div class="letter-photos reveal-b">
+                  <figure class="photo-card pinned-photo">
+                    <img
+                      src="IMG_20260430_122534_845.jpg"
+                      alt="Laly in a white traditional outfit"
+                      style="--pos-x: 53%; --pos-y: 22%;"
+                    />
+                  </figure>
+
+                  <figure class="photo-card mini-snapshot float-card">
+                    <img
+                      src="IMG_20260425_132415_906.jpg"
+                      alt="Portrait of Laly inside a decorative frame filter"
+                      style="--pos-x: 52%; --pos-y: 24%;"
+                    />
+                  </figure>
+
+                  <div class="quote-tag reveal-c">
+                    You make my world softer, brighter, and more worth protecting.
+                  </div>
+                </div>
+              </article>
+            </section>
+
+            <section class="slide" aria-label="Reasons page">
+              <article class="slide-card reasons-layout">
+                <figure class="portrait-column reveal-a">
+                  <img
+                    src="IMG_20260428_121543_225.jpg"
+                    alt="Close-up portrait of Laly with heart filter"
+                    style="--pos-x: 50%; --pos-y: 20%;"
+                  />
+                  <figcaption>Every version of you feels like home to me.</figcaption>
+                </figure>
+
+                <div class="reasons-copy reveal-b">
+                  <p class="eyebrow">What I Feel</p>
+                  <p class="script-line soft">What I keep falling for</p>
+                  <h2>You are beautiful, yes. But it is your heart that keeps undoing me.</h2>
+
+                  <div class="reason-grid">
+                    <article class="reason-card">
+                      <h3>Your softness</h3>
+                      <p>You have a gentle energy that makes my loud thoughts quiet down.</p>
+                    </article>
+                    <article class="reason-card">
+                      <h3>Your smile</h3>
+                      <p>It does not just look pretty. It changes the whole mood of my day.</p>
+                    </article>
+                    <article class="reason-card">
+                      <h3>Your presence</h3>
+                      <p>Even from far away, you make things feel safer, warmer, and more alive.</p>
+                    </article>
+                    <article class="reason-card">
+                      <h3>Your effect on me</h3>
+                      <p>You make me want to love better, speak gentler, and become more worthy of you.</p>
+                    </article>
+                  </div>
+                </div>
+              </article>
+            </section>
+
+            <section class="slide" aria-label="Gallery page">
+              <article class="slide-card gallery-layout">
+                <div class="gallery-copy reveal-a">
+                  <p class="eyebrow">Favorite Glimpses</p>
+                  <p class="script-line soft">My favorite versions of you</p>
+                  <h2>No matter how you look at the camera, my heart still loses.</h2>
+                  <p>
+                    The glowing you. The playful you. The dreamy you. The midnight-glow
+                    you. I love them all because every lovely version still leads back to
+                    the same girl I cannot stop caring for.
+                  </p>
+                </div>
+
+                <div class="mosaic reveal-b">
+                  <figure class="photo-card mosaic-a">
+                    <img
+                      src="IMG_20260428_100820_258.jpg"
+                      alt="Creative collage portrait of Laly"
+                      style="--pos-x: 50%; --pos-y: 58%;"
+                    />
+                  </figure>
+                  <figure class="photo-card mosaic-b">
+                    <img
+                      src="IMG_20260425_131226_349.jpg"
+                      alt="Night selfie of Laly with city lights"
+                      style="--pos-x: 58%; --pos-y: 26%;"
+                    />
+                  </figure>
+                  <figure class="photo-card mosaic-c">
+                    <img
+                      src="IMG_20260425_130936_153.jpg"
+                      alt="Portrait of Laly with long dark hair"
+                      style="--pos-x: 46%; --pos-y: 24%;"
+                    />
+                  </figure>
+                  <figure class="photo-card mosaic-d">
+                    <img
+                      src="IMG_20260428_121156_856.jpg"
+                      alt="Portrait of Laly looking toward the camera"
+                      style="--pos-x: 50%; --pos-y: 22%;"
+                    />
+                  </figure>
+                  <figure class="photo-card mosaic-e">
+                    <img
+                      src="IMG_20260502_161759_869.jpg"
+                      alt="Candid portrait of Laly smiling softly"
+                      style="--pos-x: 58%; --pos-y: 34%;"
+                    />
+                  </figure>
+                </div>
+
+                <p class="gallery-ribbon reveal-c">
+                  I could spend forever collecting moments of your face and still call it
+                  not enough.
+                </p>
+              </article>
+            </section>
+
+            <section class="slide" aria-label="Closing page">
+              <article class="slide-card closing-layout">
+                <div class="closing-backdrop" aria-hidden="true">
+                  <img
+                    src="IMG_20260430_122534_845.jpg"
+                    alt=""
+                    style="--pos-x: 53%; --pos-y: 20%;"
+                  />
+                </div>
+
+                <div class="closing-overlay" aria-hidden="true"></div>
+
+                <div class="closing-copy reveal-a">
+                  <p class="eyebrow">Until Then</p>
+                  <p class="script-line soft">Until I can say it in person</p>
+                  <h2>One day I will celebrate your birthday with my arms around you instead of miles between us.</h2>
+                  <p>
+                    I will be there to watch your smile happen from up close, to steal a
+                    few extra seconds from midnight, and to make sure you never have to
+                    wonder how loved you are.
+                  </p>
+                  <p class="closing-line">
+                    Until that day, keep this little proof of me: across countries,
+                    across clocks, and across every quiet night, I love you deeply.
+                    Happy Birthday, my Laly.
+                  </p>
+                  <p class="closing-signature">Yours, always.</p>
+                </div>
+
+                <figure class="photo-card closing-cameo reveal-b">
+                  <img
+                    src="IMG_20260425_130844_048.jpg"
+                    alt="Close-up portrait of Laly with glasses"
+                    style="--pos-x: 50%; --pos-y: 20%;"
+                  />
+                </figure>
+              </article>
+            </section>
+
+            <section class="slide" aria-label="Birthday celebration page">
+              <article class="slide-card celebration-layout">
+                <div class="celebration-stage reveal-a" aria-hidden="true">
+                  <div class="celebration-balloons">
+                    <span class="balloon balloon-a"><span>♥</span></span>
+                    <span class="balloon balloon-b"><span>♥</span></span>
+                    <span class="balloon balloon-c"><span>♥</span></span>
+                    <span class="balloon balloon-d"><span>♥</span></span>
+                  </div>
+
+                  <figure class="photo-card celebration-photo">
+                    <img
+                      src="IMG_20260428_121543_225.jpg"
+                      alt="Close-up portrait of Laly with glasses"
+                      style="--pos-x: 50%; --pos-y: 18%;"
+                    />
+                  </figure>
+
+                  <div class="cake-scene">
+                    <div class="cake-shadow"></div>
+                    <div class="cake-plate"></div>
+                    <div class="cake-tier cake-tier-bottom"></div>
+                    <div class="cake-tier cake-tier-top"></div>
+
+                    <div class="candles">
+                      <span class="candle"><i class="flame"></i></span>
+                      <span class="candle"><i class="flame"></i></span>
+                      <span class="candle"><i class="flame"></i></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="celebration-copy reveal-b">
+                  <p class="eyebrow">Celebrate</p>
+                  <p class="script-line soft">A little midnight celebration for you</p>
+                  <div class="birthday-rise" aria-label="Happy birthday Laly">
+                    <span>Happy</span>
+                    <span>Birthday</span>
+                    <span>Laly</span>
+                  </div>
+                  <p class="celebration-note">
+                    May this year hold more peace in your heart, more light in your
+                    smile, and more moments that make you feel deeply loved.
+                  </p>
+                  <p class="celebration-note celebration-note-strong">
+                    Happy birthday, my Laly.
+                  </p>
+                </div>
+              </article>
+            </section>
+          </div>
+        </div>
+
+        <nav class="deck-controls" aria-label="Page navigation">
+          <button
+            id="prevButton"
+            class="orbit-nav orbit-nav-prev"
+            type="button"
+            aria-label="Go to previous page"
+          >
+            <span class="orbit-chevron" aria-hidden="true"></span>
+            <span class="orbit-caption" aria-hidden="true">rewind</span>
+          </button>
+
+          <div class="nav-core" aria-hidden="true">
+            <span class="nav-core-ring nav-core-ring-a"></span>
+            <span class="nav-core-ring nav-core-ring-b"></span>
+            <span class="nav-core-heart">♥</span>
+            <div id="pageDots" class="page-dots" aria-label="Page progress"></div>
+          </div>
+
+          <button
+            id="nextButton"
+            class="orbit-nav orbit-nav-next"
+            type="button"
+            aria-label="Go to next page"
+          >
+            <span class="orbit-chevron" aria-hidden="true"></span>
+            <span class="orbit-caption" aria-hidden="true">drift</span>
+          </button>
+        </nav>
+      </main>
+    </div>
+
+    <script src="surprise.js"></script>
+  </body>
+</html>
